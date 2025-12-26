@@ -1,0 +1,15 @@
+*.pem
+private-gpt-key.pem
+
+models/
+db/
+
+v.venv/
+venv/
+env/
+
+__pycache__/
+*.log
+system_health.log
+.DS_Store
+.vscode/

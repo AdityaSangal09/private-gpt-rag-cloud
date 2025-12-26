@@ -1,0 +1,15 @@
+venv/
+.venv/
+env/
+db
+models/
+*.gguf
+*.bin
+.git
+.git/
+.gitignore
+.vscode/
+__pycache__/
+*.pyc
+Dockerfile
+README.md

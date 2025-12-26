@@ -1,0 +1,10 @@
+streamlit
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-core==0.1.52
+langchain-text-splitters==0.0.1
+chromadb==0.4.24
+pypdf
+sentence-transformers
+huggingface-hub
+boto3
